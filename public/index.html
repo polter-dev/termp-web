@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>termp: your terminal, as Discord Rich Presence</title>
-<meta name="description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 48 tools out of the box. No bot token, no telemetry.">
+<meta name="description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 72 tools out of the box. No bot token, no telemetry.">
 <link rel="canonical" href="https://termp.polter.sh/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="termp">
 <meta property="og:title" content="termp: your terminal, as Discord Rich Presence">
-<meta property="og:description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 48 tools out of the box. No bot token, no telemetry.">
+<meta property="og:description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 72 tools out of the box. No bot token, no telemetry.">
 <meta property="og:url" content="https://termp.polter.sh/">
-<meta property="og:image" content="https://termp.polter.sh/og.png?v=2">
+<meta property="og:image" content="https://termp.polter.sh/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="termp: Discord Rich Presence for your terminal">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="termp: your terminal, as Discord Rich Presence">
-<meta name="twitter:description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 48 tools out of the box. No bot token, no telemetry.">
-<meta name="twitter:image" content="https://termp.polter.sh/og.png?v=2">
+<meta name="twitter:description" content="termp shows what you're running in your terminal (Claude Code, vim, lazygit) as Discord Rich Presence. 72 tools out of the box. No bot token, no telemetry.">
+<meta name="twitter:image" content="https://termp.polter.sh/og.png?v=3">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
@@ -112,7 +112,7 @@
         <div style="flex: 1; border-top: 1px solid #16161a; padding-top: 22px;">
           <sc-if value="{{ isSel0 }}" hint-placeholder-val="{{ true }}">
             <div style="animation: {{ contentAnim }}; color: #8a8a94; font-size: 14px; line-height: 1.85; max-width: 640px;">
-              <span style="color: #b8b8c2;">termp</span> shows what you're running in your terminal as Discord Rich Presence. It's like "playing a game", except it's Claude Code, vim, or lazygit. 48 tools detected out of the box, custom ones via config. Logo, elapsed timer, optional cwd.
+              <span style="color: #b8b8c2;">termp</span> shows what you're running in your terminal as Discord Rich Presence. It's like "playing a game", except it's Claude Code, vim, or lazygit. 72 tools detected out of the box, custom ones via config. Logo, elapsed timer, optional cwd.
             </div>
             <div style="animation: {{ contentAnim }}; margin: 24px auto 0; width: 100%; max-width: 640px; display: flex; align-items: stretch; justify-content: center; flex-wrap: wrap; gap: 12px; box-sizing: border-box;">
               <div style="position: relative; flex: 1 1 360px; min-width: 0; max-width: 440px; padding: 17px 18px 19px; background: #111214; border: 1px solid #292a30; border-radius: 12px; box-shadow: 0 14px 36px rgba(0,0,0,0.34); box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column;">
@@ -170,7 +170,7 @@
           </sc-if>
           <sc-if value="{{ isSel4 }}" hint-placeholder-val="{{ false }}">
             <div style="animation: {{ contentAnim }}; display: flex; flex-direction: column; gap: 12px;">
-              <span style="color: #8a8a94; font-size: 14px; line-height: 1.75;"><span style="color: #b8b8c2;">48 tools</span> detected out of the box, plus any tool you add.</span>
+              <span style="color: #8a8a94; font-size: 14px; line-height: 1.75;"><span style="color: #b8b8c2;">72 tools</span> detected out of the box, plus any tool you add.</span>
               <div role="region" aria-label="supported tools" style="position: relative; width: 100%; height: clamp(250px, 38vh, 350px); overflow: hidden; border: 1px solid #202026; border-radius: 10px; background: radial-gradient(circle at 48% 46%, rgba(171,147,237,0.055), transparent 48%), #0a0a0c; box-sizing: border-box;">
                 <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">{{ supportedToolNames }}</span>
                 <div aria-hidden="true">
@@ -232,7 +232,7 @@
                     <sc-if value="{{ isFaq2 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>Is it free? Is it open source?</span></div><div class="fd-a">Yes to both. It is <b>MIT-licensed</b>, with the full source public on GitHub.</div></div></sc-if>
                     <sc-if value="{{ isFaq3 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>How do I install it?</span></div><div class="fd-a"><b>macOS:</b> <code>brew install --cask polter-dev/tap/termp</code><br><b>Linux:</b> <code>curl -fsSL https://termp.polter.sh/install.sh | sh</code><br><b>Windows:</b> install with Scoop <span class="muted">(new to Scoop? <a href="https://scoop.sh" target="_blank" rel="noopener noreferrer">60-second setup →</a>)</span><br>Then run <code>termp setup</code> once.</div></div></sc-if>
                     <sc-if value="{{ isFaq4 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>Do I need a Discord bot or an API token?</span></div><div class="fd-a">No. There is nothing to create, paste, or keep secret. It uses a built-in public app ID that is safe to share (it is not a password).</div></div></sc-if>
-                    <sc-if value="{{ isFaq5 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>How do I get it to show a tool it didn't recognize?</span></div><div class="fd-a">Add it to your <code>config.toml</code>. Changes are picked up instantly, with no restart needed. <b>48 tools</b> are recognized out of the box.</div></div></sc-if>
+                    <sc-if value="{{ isFaq5 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>How do I get it to show a tool it didn't recognize?</span></div><div class="fd-a">Add it to your <code>config.toml</code>. Changes are picked up instantly, with no restart needed. <b>72 tools</b> are recognized out of the box.</div></div></sc-if>
                     <sc-if value="{{ isFaq6 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>How do I pause, turn it off, or uninstall it?</span></div><div class="fd-a"><b>Pause:</b> <code>termp disable</code> (resume with <code>termp enable</code>). <b>Stop now:</b> <code>termp stop</code>. <b>Remove start-at-login:</b> <code>termp uninstall</code>. <b>Remove everything:</b> <code>termp uninstall --all</code> (it asks first).</div></div></sc-if>
                     <sc-if value="{{ isFaq7 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>Does it start automatically when I log in? Can I turn that off?</span></div><div class="fd-a">Only if you choose it during setup, so it stays off unless you say yes. You can pause or remove it any time.</div></div></sc-if>
                     <sc-if value="{{ isFaq8 }}" hint-placeholder-val="{{ false }}"><div class="fd-panel"><div class="fd-q"><span class="mark">▸</span><span>Does Discord have to be running? Does browser Discord work?</span></div><div class="fd-a">The <b>Discord desktop app</b> must be open on the same computer. The browser version will not work for this.</div></div></sc-if>
@@ -284,7 +284,21 @@ class Component extends DCLogic {
     const tools = [
       { id: 'claude-code', name: 'Claude Code', logo: '/logos/claude-code.png' },
       { id: 'gemini-cli', name: 'Gemini CLI', logo: '/logos/gemini-cli.png' },
+      { id: 'antigravity-cli', name: 'Antigravity CLI', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/antigravity-color.png' },
       { id: 'codex-cli', name: 'Codex CLI', logo: '/logos/codex-cli.png' },
+      { id: 'opencode', name: 'OpenCode', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/opencode.png' },
+      { id: 'pi', name: 'Pi', logo: null },
+      { id: 'oh-my-pi', name: 'Oh My Pi', logo: null },
+      { id: 'qwen-code', name: 'Qwen Code', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/qwen-color.png' },
+      { id: 'droid', name: 'Droid', logo: null },
+      { id: 'cline', name: 'Cline CLI', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/cline.png' },
+      { id: 'github-copilot-cli', name: 'GitHub Copilot CLI', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/githubcopilot.png' },
+      { id: 'grok-build', name: 'Grok Build', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/grok.png' },
+      { id: 'goose', name: 'Goose', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/goose.png' },
+      { id: 'amp', name: 'Amp', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/amp-color.png' },
+      { id: 'kilo-cli', name: 'Kilo CLI', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/kilocode.png' },
+      { id: 'crush', name: 'Crush', logo: null },
+      { id: 'hermes-agent', name: 'Hermes Agent', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/hermesagent.png' },
       { id: 'aider', name: 'aider', logo: '/logos/aider.png' },
       { id: 'ollama', name: 'Ollama', logo: '/logos/ollama.png' },
       { id: 'nvim', name: 'Neovim', logo: 'https://cdn.simpleicons.org/neovim' },
@@ -294,30 +308,37 @@ class Component extends DCLogic {
       { id: 'nano', name: 'nano', logo: null },
       { id: 'micro', name: 'micro', logo: null },
       { id: 'kakoune', name: 'Kakoune', logo: null },
+      { id: 'fresh', name: 'Fresh', logo: null },
       { id: 'tmux', name: 'tmux', logo: 'https://cdn.simpleicons.org/tmux' },
       { id: 'zellij', name: 'Zellij', logo: null },
       { id: 'screen', name: 'GNU Screen', logo: null },
       { id: 'lazygit', name: 'lazygit', logo: null },
       { id: 'gitui', name: 'GitUI', logo: null },
       { id: 'tig', name: 'tig', logo: null },
+      { id: 'gh-dash', name: 'gh-dash', logo: 'https://unpkg.com/@lobehub/icons-static-png@1.91.0/dark/github.png' },
       { id: 'yazi', name: 'Yazi', logo: null },
       { id: 'ranger', name: 'ranger', logo: null },
       { id: 'nnn', name: 'nnn', logo: null },
       { id: 'lf', name: 'lf', logo: null },
       { id: 'mc', name: 'Midnight Commander', logo: null },
       { id: 'broot', name: 'broot', logo: null },
+      { id: 'superfile', name: 'superfile', logo: null },
       { id: 'htop', name: 'htop', logo: null },
       { id: 'btop', name: 'btop', logo: null },
       { id: 'glances', name: 'Glances', logo: null },
       { id: 'bottom', name: 'bottom', logo: null },
       { id: 'gtop', name: 'gtop', logo: null },
       { id: 'bpytop', name: 'bpytop', logo: null },
+      { id: 'nvtop', name: 'nvtop', logo: null },
+      { id: 'macmon', name: 'macmon', logo: null },
       { id: 'k9s', name: 'k9s', logo: null },
       { id: 'lazydocker', name: 'lazydocker', logo: 'https://cdn.simpleicons.org/docker' },
       { id: 'ctop', name: 'ctop', logo: 'https://cdn.simpleicons.org/docker' },
+      { id: 'dive', name: 'dive', logo: 'https://cdn.simpleicons.org/docker' },
       { id: 'kubectl-tui', name: 'kubectl tui', logo: 'https://cdn.simpleicons.org/kubernetes' },
       { id: 'ncdu', name: 'ncdu', logo: null },
       { id: 'gdu', name: 'gdu', logo: null },
+      { id: 'dua', name: 'dua', logo: null },
       { id: 'taskwarrior', name: 'Taskwarrior', logo: null },
       { id: 'calcurse', name: 'calcurse', logo: null },
       { id: 'neomutt', name: 'NeoMutt', logo: null },
@@ -329,7 +350,10 @@ class Component extends DCLogic {
       { id: 'spotify-player', name: 'spotify_player', logo: null },
       { id: 'gping', name: 'gping', logo: null },
       { id: 'bandwhich', name: 'bandwhich', logo: null },
-      { id: 'dust', name: 'dust', logo: null }
+      { id: 'dust', name: 'dust', logo: null },
+      { id: 'lnav', name: 'lnav', logo: null },
+      { id: 'pgcli', name: 'pgcli', logo: 'https://cdn.simpleicons.org/postgresql' },
+      { id: 'mycli', name: 'mycli', logo: 'https://cdn.simpleicons.org/mysql' }
     ];
     const motions = ['tool-drift-a', 'tool-drift-b', 'tool-drift-c', 'tool-drift-d'];
     return tools.map((tool) => {
